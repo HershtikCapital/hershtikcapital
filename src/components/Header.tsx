@@ -37,7 +37,7 @@ export default function Header({ currentPage, setCurrentPage }: HeaderProps) {
             className="flex items-center space-x-3 cursor-pointer group"
           >
             <img 
-              src="/src/assets/images/hershtik_logo_full_frame_1780410240664.png" 
+              src="/logo.png.png" 
               alt="Hershtik Capital corporate circular seal" 
               className="w-14 h-14 object-cover rounded-full shadow-lg shadow-amber-500/10 border border-amber-500/20"
               referrerPolicy="no-referrer"
